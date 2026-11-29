@@ -1,58 +1,20 @@
-.auth-container {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, #2b3176 0%, #1c6cb3 100%);
-  padding: 30px;
-  font-family: "Poppins", sans-serif;
-}
-
-.auth-card {
-  background: rgba(255, 255, 255, 0.95);
-  border-radius: 20px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-  padding: 40px;
-  width: 100%;
-  max-width: 440px;
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.auth-title {
-  font-size: 28px;
-  font-weight: 700;
-  color: #2b3176;
-  margin-bottom: 8px;
-}
-
-.auth-subtitle {
-  color: #6c757d;
-  margin-bottom: 32px;
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-/* Focus ring animation for inputs */
+/* Focus ring utility for inputs */
 .ring-offset-2 {
   --tw-ring-offset-width: 2px;
 }
 
-/* Smooth transitions */
-.transition-all {
-  transition-property: all;
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+/* Non-colliding subtle card shadow (avoids Bootstrap .shadow-sm !important) */
+.signup-card-shadow,
+.signup-card-hover:hover {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow:
+    var(--tw-ring-offset-shadow, 0 0 #0000),
+    var(--tw-ring-shadow, 0 0 #0000),
+    var(--tw-shadow);
 }
 
-.duration-200 {
-  transition-duration: 200ms;
-}
-
-.duration-300 {
-  transition-duration: 300ms;
-}
-
-/* Custom scrollbar for modals */
+/* Custom scrollbar for modals and dropdown lists */
 .overflow-y-auto::-webkit-scrollbar {
   width: 6px;
 }
@@ -71,33 +33,7 @@
   background: #a1a1a1;
 }
 
-/* Responsive adjustments */
-@media (max-width: 1024px) {
-  .auth-card {
-    max-width: 500px;
-  }
-}
-
-@media (max-width: 640px) {
-  .auth-container {
-    padding: 16px;
-  }
-
-  .auth-card {
-    padding: 24px;
-    border-radius: 16px;
-  }
-
-  .auth-title {
-    font-size: 22px;
-  }
-
-  .auth-subtitle {
-    font-size: 13px;
-  }
-}
-
-/* Animation for modals */
+/* Animations for modals and dropdown panels */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -107,9 +43,9 @@
   }
 }
 
-@keyframes slideUp {
+@keyframes dropdownSlide {
   from {
-    transform: translateY(20px);
+    transform: translateY(6px);
     opacity: 0;
   }
   to {
@@ -132,13 +68,15 @@ input[type="checkbox"] {
   accent-color: #a41d31;
 }
 
-/* Form validation visual cues */
-.border-red-300 {
+/* Interactive validation without flashing on untouched controls */
+.signup-input:user-invalid {
   border-color: #fca5a5;
 }
 
-.text-red-500 {
-  color: #ef4444;
+/* Clean focus-visible ring for standalone interactive controls */
+.signup-focusable:focus-visible {
+  outline: 2px solid #1c6cb3;
+  outline-offset: 2px;
 }
 
 /* Loading spinner */
@@ -169,7 +107,20 @@ input[type="checkbox"] {
   animation: fadeIn 0.2s ease;
 }
 
-/* Municipality dropdown animation */
-ul.absolute {
-  animation: slideUp 0.2s ease;
+/* Custom listbox animation */
+.signup-dropdown-panel {
+  animation: dropdownSlide 0.16s ease-out;
+}
+
+/* Respect user reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .transition-all,
+  .transition-transform,
+  .transition-colors,
+  img[alt="CCDI Logo"],
+  .fixed.inset-0,
+  .signup-dropdown-panel {
+    transition: none !important;
+    animation: none !important;
+  }
 }

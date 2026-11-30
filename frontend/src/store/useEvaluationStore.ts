@@ -1,8 +1,8 @@
 // src/store/useEvaluationStore.ts
 import { create } from "zustand";
-import type { AssessmentResult } from "../src/types";
+import type { AssessmentResult } from "../types";
 import { createJSONStorage, persist } from "zustand/middleware";
-import { StorageEncryptor } from "./../src/components/ResultPage/utils/encryption";
+import { StorageEncryptor } from "../components/ResultPage/utils/encryption";
 
 type EvaluationState = {
   name: string;

@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useAssessmentState } from "./useAssessmentState";
-import { useEvaluationStore } from "../../store/useEvaluationStore";
+import { useEvaluationStore } from "../store/useEvaluationStore";
 
 export const useResultsHydration = () => {
   const { assessmentResult } = useAssessmentState();

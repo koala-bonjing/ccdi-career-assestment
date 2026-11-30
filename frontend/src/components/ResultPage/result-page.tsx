@@ -28,7 +28,7 @@ import {
   generateResultsDocument,
 } from "../../hooks/saveResultsAsDocument";
 import { useAssessmentState } from "../../hooks/useAssessmentState";
-import { useEvaluationStore } from "../../../store/useEvaluationStore";
+import { useEvaluationStore } from "../../store/useEvaluationStore";
 
 import "./result-page.css";
 import type { AssessmentResult } from "../../types";

@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useAuth } from "../context/AuthContext";
 import axios from "axios";
 import { BASE_URL } from "../config/constants";
-import { useEvaluationStore } from "../../store/useEvaluationStore";
+import { useEvaluationStore } from "../store/useEvaluationStore";
 import { StorageEncryptor } from "../components/ResultPage/utils/encryption";
 import type {
   AssessmentResult,

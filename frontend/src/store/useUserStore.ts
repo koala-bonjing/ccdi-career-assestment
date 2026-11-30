@@ -1,6 +1,6 @@
 // store/useUserStore.ts
 import { create } from 'zustand';
-import type { User } from '../src/types';
+import type { User } from '../types';
 
 interface UserStore {
   currentUser: User | null;

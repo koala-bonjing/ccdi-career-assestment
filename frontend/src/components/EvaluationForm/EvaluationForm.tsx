@@ -6,8 +6,8 @@ import type {
   User,
   ProgramScores,
 } from "../../types";
-import { useEvaluationStore } from "../../../store/useEvaluationStore";
-import { useWelcomeScreen } from "../../../store/useWelcomeScreenStore";
+import { useEvaluationStore } from "../../store/useEvaluationStore";
+import { useWelcomeScreen } from "../../store/useWelcomeScreenStore";
 import { useAuth } from "../../context/AuthContext";
 import AssessmentForm from "../AssestmentForm//assessment-form";
 import ResultsPage from "../../components/ResultPage/result-page";

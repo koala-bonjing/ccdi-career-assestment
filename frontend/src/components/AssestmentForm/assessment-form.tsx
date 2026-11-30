@@ -1,5 +1,5 @@
   import React, { useState, useEffect, useRef } from "react";
-  import { useEvaluationStore } from "../../../store/useEvaluationStore";
+  import { useEvaluationStore } from "../../store/useEvaluationStore";
   import {
     useAssessmentQuestions,
     type Question,

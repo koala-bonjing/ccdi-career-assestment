@@ -1,6 +1,6 @@
 // src/store/useEvaluationStore.ts
 import { create } from "zustand";
-import type { AssessmentResult } from "../src/types";
+import type { AssessmentResult } from "../types";
 
 type EvaluationState = {
   name: string;

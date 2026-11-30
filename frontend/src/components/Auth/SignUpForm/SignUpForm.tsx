@@ -30,7 +30,7 @@ import type {
 } from "./types/sign-up";
 import "./SignUpForm.css";
 import { useAuth } from "../../../context/AuthContext";
-import { useUserStore } from "../../../../store/useUserStore";
+import { useUserStore } from "../../../store/useUserStore";
 import LOGO_Alt from "../../../assets/logoCCDI.png";
 
 // ── Bicol Region complete municipality/city data ──────────────────────────────

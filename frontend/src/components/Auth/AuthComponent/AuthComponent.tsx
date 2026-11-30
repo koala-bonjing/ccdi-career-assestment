@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import SignupForm from "../SignUpForm/SignUpForm";
 import LoginForm from "../LoginForm/LoginForm";
 import { useAuth, type User } from "../../../context/AuthContext";
-import { useUserStore } from "../../../../store/useUserStore";
+import { useUserStore } from "../../../store/useUserStore";
 
 interface AuthComponentProps {
   initialMode: "signup" | "login";
